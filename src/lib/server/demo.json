@@ -1,0 +1,329 @@
+[
+  {
+    "id": 1,
+    "date": "18 августа 2025",
+    "files": [
+      {
+        "id": "1C",
+        "owner": "C",
+        "name": "DSC_4013.JPG",
+        "path": "Camera/2025/Originals/DSC_4013.JPG",
+        "src": "/demo/1470770841072-f978cf4d019e.jpg",
+        "size": 324227,
+        "dim": "1440 × 960",
+        "hash": "1974e9bb3ba97de5d52c1b2180612d882d6b07aa47bd95f965f33ebae78d8691"
+      },
+      {
+        "id": "1D",
+        "owner": "D",
+        "name": "IMG_7025.JPG",
+        "path": "Alex/iPhone/DCIM/IMG_7025.JPG",
+        "src": "/demo/1470770841072-f978cf4d019e.jpg",
+        "size": 324227,
+        "dim": "1440 × 960",
+        "hash": "1974e9bb3ba97de5d52c1b2180612d882d6b07aa47bd95f965f33ebae78d8691"
+      },
+      {
+        "id": "1W",
+        "owner": "W",
+        "name": "IMG_1581.JPG",
+        "path": "Sam/iPhone/DCIM/IMG_1581.JPG",
+        "src": "/demo/1470770841072-f978cf4d019e.jpg",
+        "size": 324227,
+        "dim": "1440 × 960",
+        "hash": "1974e9bb3ba97de5d52c1b2180612d882d6b07aa47bd95f965f33ebae78d8691"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "id": 2,
+    "date": "12 июля 2025",
+    "files": [
+      {
+        "id": "2D",
+        "owner": "D",
+        "name": "IMG_7026.JPG",
+        "path": "Alex/iPhone/DCIM/IMG_7026.JPG",
+        "src": "/demo/1517849845537-4d257902454a.jpg",
+        "size": 348632,
+        "dim": "1440 × 1920",
+        "hash": "2806b2857ae09d31760380946f6d6220e22c9df82ddb145400c40a3ae9371552"
+      },
+      {
+        "id": "2W",
+        "owner": "W",
+        "name": "IMG_1582.JPG",
+        "path": "Sam/iPhone/DCIM/IMG_1582.JPG",
+        "src": "/demo/1517849845537-4d257902454a.jpg",
+        "size": 348632,
+        "dim": "1440 × 1920",
+        "hash": "2806b2857ae09d31760380946f6d6220e22c9df82ddb145400c40a3ae9371552"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "id": 3,
+    "date": "7 июля 2025",
+    "files": [
+      {
+        "id": "3C",
+        "owner": "C",
+        "name": "DSC_4015.JPG",
+        "path": "Camera/2025/Originals/DSC_4015.JPG",
+        "src": "/demo/1476514525535-07fb3b4ae5f1.jpg",
+        "size": 343520,
+        "dim": "1440 × 960",
+        "hash": "ea20fc50fd990ee0c6bf6fccdfa46032500d91f0f31b543026e57ed31461593d"
+      },
+      {
+        "id": "3D",
+        "owner": "D",
+        "name": "IMG_7027.JPG",
+        "path": "Alex/iPhone/DCIM/IMG_7027.JPG",
+        "src": "/demo/1476514525535-07fb3b4ae5f1.jpg",
+        "size": 343520,
+        "dim": "1440 × 960",
+        "hash": "ea20fc50fd990ee0c6bf6fccdfa46032500d91f0f31b543026e57ed31461593d"
+      },
+      {
+        "id": "3W",
+        "owner": "W",
+        "name": "IMG_1583.JPG",
+        "path": "Sam/iPhone/DCIM/IMG_1583.JPG",
+        "src": "/demo/1476514525535-07fb3b4ae5f1-small.jpg",
+        "size": 126865,
+        "dim": "900 × 600",
+        "hash": "6c75a00a82c845c29d1b9ba2fca8034f44005d0f634a5ec7dccfd5d997397f11"
+      }
+    ],
+    "exact": false
+  },
+  {
+    "id": 4,
+    "date": "20 июня 2025",
+    "files": [
+      {
+        "id": "4C",
+        "owner": "C",
+        "name": "DSC_4016.JPG",
+        "path": "Camera/2025/Originals/DSC_4016.JPG",
+        "src": "/demo/1507525428034-b723cf961d3e.jpg",
+        "size": 198436,
+        "dim": "1440 × 957",
+        "hash": "2a2ea0b2afedb00b2cafc2bc80a5e4e28f894635f330c0668535fbefbbf62ba1"
+      },
+      {
+        "id": "4W",
+        "owner": "W",
+        "name": "IMG_1584.JPG",
+        "path": "Sam/iPhone/DCIM/IMG_1584.JPG",
+        "src": "/demo/1507525428034-b723cf961d3e.jpg",
+        "size": 198436,
+        "dim": "1440 × 957",
+        "hash": "2a2ea0b2afedb00b2cafc2bc80a5e4e28f894635f330c0668535fbefbbf62ba1"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "id": 5,
+    "date": "3 июня 2025",
+    "files": [
+      {
+        "id": "5D",
+        "owner": "D",
+        "name": "IMG_7029.JPG",
+        "path": "Alex/iPhone/DCIM/IMG_7029.JPG",
+        "src": "/demo/1493246507139-91e8fad9978e.jpg",
+        "size": 242494,
+        "dim": "1440 × 960",
+        "hash": "ae5182438b3cfb7d4adf6b885b8b5e860968923e1d3300bfa8ec8e1f76038a8c"
+      },
+      {
+        "id": "5W",
+        "owner": "W",
+        "name": "IMG_1585.JPG",
+        "path": "Sam/iPhone/DCIM/IMG_1585.JPG",
+        "src": "/demo/1493246507139-91e8fad9978e-small.jpg",
+        "size": 90126,
+        "dim": "900 × 600",
+        "hash": "bc9598eb70f695da87f4bc2ae703def9358e4d5024d78b0de3fbf4a54f7d2b7b"
+      }
+    ],
+    "exact": false
+  },
+  {
+    "id": 6,
+    "date": "14 мая 2025",
+    "files": [
+      {
+        "id": "6C",
+        "owner": "C",
+        "name": "DSC_4018.JPG",
+        "path": "Camera/2025/Originals/DSC_4018.JPG",
+        "src": "/demo/1519608487953-e999c86e7455.jpg",
+        "size": 215009,
+        "dim": "1440 × 960",
+        "hash": "6fd8afda5876b05d572df3a8381cf56e465932ad26b1a90b03f9386788184fd0"
+      },
+      {
+        "id": "6D",
+        "owner": "D",
+        "name": "IMG_7030.JPG",
+        "path": "Alex/iPhone/DCIM/IMG_7030.JPG",
+        "src": "/demo/1519608487953-e999c86e7455-small.jpg",
+        "size": 75815,
+        "dim": "900 × 600",
+        "hash": "5c9a658db67f8c26c6abafed55e50e78450c0dfccc8cdfd800e9f87c59115d43"
+      }
+    ],
+    "exact": false
+  },
+  {
+    "id": 7,
+    "date": "8 мая 2025",
+    "files": [
+      {
+        "id": "7C",
+        "owner": "C",
+        "name": "DSC_4019.JPG",
+        "path": "Camera/2025/Originals/DSC_4019.JPG",
+        "src": "/demo/1501785888041-af3ef285b470.jpg",
+        "size": 398836,
+        "dim": "1440 × 960",
+        "hash": "c84889bcd82c1a8ff4f35553510b2889500fa72b63450baff24f8eb44bcbcaa8"
+      },
+      {
+        "id": "7D",
+        "owner": "D",
+        "name": "IMG_7031.JPG",
+        "path": "Alex/iPhone/DCIM/IMG_7031.JPG",
+        "src": "/demo/1501785888041-af3ef285b470.jpg",
+        "size": 398836,
+        "dim": "1440 × 960",
+        "hash": "c84889bcd82c1a8ff4f35553510b2889500fa72b63450baff24f8eb44bcbcaa8"
+      },
+      {
+        "id": "7W",
+        "owner": "W",
+        "name": "IMG_1587.JPG",
+        "path": "Sam/iPhone/DCIM/IMG_1587.JPG",
+        "src": "/demo/1501785888041-af3ef285b470.jpg",
+        "size": 398836,
+        "dim": "1440 × 960",
+        "hash": "c84889bcd82c1a8ff4f35553510b2889500fa72b63450baff24f8eb44bcbcaa8"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "id": 8,
+    "date": "15 апреля 2025",
+    "files": [
+      {
+        "id": "8C",
+        "owner": "C",
+        "name": "DSC_4020.JPG",
+        "path": "Camera/2025/Originals/DSC_4020.JPG",
+        "src": "/demo/1500530855697-b586d89ba3ee.jpg",
+        "size": 628375,
+        "dim": "1440 × 2160",
+        "hash": "7aa17b51938fcd8a99f95ddf0cdf9721811099e80f19b54b1050b98cb273feb0"
+      },
+      {
+        "id": "8W",
+        "owner": "W",
+        "name": "IMG_1588.JPG",
+        "path": "Sam/iPhone/DCIM/IMG_1588.JPG",
+        "src": "/demo/1500530855697-b586d89ba3ee-small.jpg",
+        "size": 207096,
+        "dim": "900 × 1350",
+        "hash": "82a2d0d9f18026866b5813a6787a654515cfdbed74eb29e85515d13cbb851717"
+      }
+    ],
+    "exact": false
+  },
+  {
+    "id": 9,
+    "date": "8 апреля 2025",
+    "files": [
+      {
+        "id": "9D",
+        "owner": "D",
+        "name": "IMG_7033.JPG",
+        "path": "Alex/iPhone/DCIM/IMG_7033.JPG",
+        "src": "/demo/1470071459604-3b5ec3a7fe05.jpg",
+        "size": 253438,
+        "dim": "1440 × 858",
+        "hash": "1c561521699cff8fff3168817caaef82ee123b343196a8817c7284713f75ae46"
+      },
+      {
+        "id": "9W",
+        "owner": "W",
+        "name": "IMG_1589.JPG",
+        "path": "Sam/iPhone/DCIM/IMG_1589.JPG",
+        "src": "/demo/1470071459604-3b5ec3a7fe05.jpg",
+        "size": 253438,
+        "dim": "1440 × 858",
+        "hash": "1c561521699cff8fff3168817caaef82ee123b343196a8817c7284713f75ae46"
+      }
+    ],
+    "exact": true
+  },
+  {
+    "id": 10,
+    "date": "2 марта 2025",
+    "files": [
+      {
+        "id": "10C",
+        "owner": "C",
+        "name": "DSC_4022.JPG",
+        "path": "Camera/2025/Originals/DSC_4022.JPG",
+        "src": "/demo/1500534623283-312aade485b7.jpg",
+        "size": 70784,
+        "dim": "1440 × 960",
+        "hash": "2bd6797eab3d153f98bb660f71672e6f02997a94900a78c29d7e32f9f738d4e6"
+      },
+      {
+        "id": "10D",
+        "owner": "D",
+        "name": "IMG_7034.JPG",
+        "path": "Alex/iPhone/DCIM/IMG_7034.JPG",
+        "src": "/demo/1500534623283-312aade485b7-small.jpg",
+        "size": 27003,
+        "dim": "900 × 600",
+        "hash": "43bc7f0de3054af04633393e148400e56050827f26d2aa7ad7448026205832ab"
+      }
+    ],
+    "exact": false
+  },
+  {
+    "id": 11,
+    "date": "25 января 2025",
+    "files": [
+      {
+        "id": "11C",
+        "owner": "C",
+        "name": "DSC_4023.JPG",
+        "path": "Camera/2025/Originals/DSC_4023.JPG",
+        "src": "/demo/1500534314209-a25ddb2bd429.jpg",
+        "size": 174858,
+        "dim": "1440 × 2160",
+        "hash": "f137727c2d16a32da73d1684ad627d340b7fdaeaa78012e29d61b30f8a263af0"
+      },
+      {
+        "id": "11D",
+        "owner": "D",
+        "name": "IMG_7035.JPG",
+        "path": "Alex/iPhone/DCIM/IMG_7035.JPG",
+        "src": "/demo/1500534314209-a25ddb2bd429.jpg",
+        "size": 174858,
+        "dim": "1440 × 2160",
+        "hash": "f137727c2d16a32da73d1684ad627d340b7fdaeaa78012e29d61b30f8a263af0"
+      }
+    ],
+    "exact": true
+  }
+]

@@ -1,0 +1,19 @@
+[Unit]
+Description=Photo Cleaner Camera portraits
+After=network-online.target docker.service
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/photo-cleaner
+ExecStart=/opt/photo-cleaner/eyes-env/bin/python -Bu portrait.py scan
+UMask=0077
+Nice=18
+IOSchedulingClass=idle
+CPUQuota=150%
+MemoryHigh=1400M
+MemoryMax=2G
+ProtectSystem=strict
+ProtectHome=yes
+ReadOnlyPaths=/mnt/example-media
+ReadWritePaths=/opt/photo-cleaner
+NoNewPrivileges=yes
+TimeoutStartSec=4h

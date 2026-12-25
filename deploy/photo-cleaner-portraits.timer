@@ -1,0 +1,7 @@
+[Unit]
+Description=Incremental Camera portrait checks
+[Timer]
+OnBootSec=5min
+OnUnitInactiveSec=15min
+[Install]
+WantedBy=timers.target

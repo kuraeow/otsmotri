@@ -1,0 +1,15 @@
+[Unit]
+Description=Photo Cleaner catalog export
+After=docker.service network-online.target
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/photo-cleaner
+ExecStart=/usr/bin/python3 -B sync.py
+UMask=0077
+Nice=15
+IOSchedulingClass=idle
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/opt/photo-cleaner
+NoNewPrivileges=yes
+TimeoutStartSec=20min

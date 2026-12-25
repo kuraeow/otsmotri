@@ -1,0 +1,18 @@
+[Unit]
+Description=Photo Cleaner LAN viewer and Immich trash
+After=network-online.target
+Wants=network-online.target
+[Service]
+WorkingDirectory=/opt/photo-cleaner
+ExecStart=/usr/bin/python3 -B server.py
+User=photo-cleaner
+StateDirectory=photo-cleaner
+StateDirectoryMode=0700
+ProtectSystem=strict
+ProtectHome=yes
+NoNewPrivileges=yes
+PrivateTmp=yes
+Restart=on-failure
+RestartSec=5
+[Install]
+WantedBy=multi-user.target

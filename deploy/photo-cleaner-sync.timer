@@ -1,0 +1,7 @@
+[Unit]
+Description=Refresh Photo Cleaner catalog
+[Timer]
+OnBootSec=3min
+OnUnitInactiveSec=15min
+[Install]
+WantedBy=timers.target
