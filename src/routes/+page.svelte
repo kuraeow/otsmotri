@@ -175,22 +175,27 @@
     return set ? group.files.filter(f=>f!==file && set.includes(assetKey(f)) && !trashIds.has(assetKey(f))) : [];
   }
   const rules = $derived(selectionRules(groups, trashIds, quality));
-  let explainId=$state('');
-  function shotLabel(file) {
-    const pos=current.files.findIndex(x=>assetKey(x)===assetKey(file));
-    return quality && pos>=0 ? '№'+(pos+1)+' · '+file.name : file.name;
-  }
-  function choose(filesToMark, automatic = false, release = null) {
+  function choose(filesToMark, automatic = false) {
+    let release = null;
+    if (!automatic && filesToMark.length === 1) {
+      const block = blockedChoice(rules, pickedAssets, filesToMark[0], visibleFiles);
+      if (block && !block.swap) {
+        note = !block.others.length ? 'Это последняя доступная копия.'
+          : block.type === 'exact' ? 'Сначала оставьте другую точную копию.'
+          : block.type === 'series' ? 'Сначала оставьте другой кадр серии.'
+          : 'Сначала оставьте другую копию.';
+        return;
+      }
+      release = block?.swap;
+    }
     const selected = new Set(pickedAssets);
     if (release) selected.delete(assetKey(release));
     for (const f of filesToMark) if (!protectedFile(f)) selected.add(assetKey(f));
     if (rules.some(r=>r.files.every(f=>selected.has(assetKey(f))))) {
-      if (!automatic && filesToMark.length===1) explainId=filesToMark[0].id;
-      else note = 'Оставьте хотя бы один файл в каждой серии и каждом совпадении.';
+      note = 'Оставьте хотя бы один файл в каждой серии и каждом совпадении.';
       return;
     }
     if (release) forget(new Set([assetKey(release)]));
-    explainId='';
     choices[groupKey(current)] = current.files.filter(f=>selected.has(assetKey(f))).map(assetKey);
     if (!automatic) note = '';
   }
@@ -670,7 +675,6 @@
               {@const locked = protectedFile(f)}
               {@const grid=grids[f.id]}
               {@const remove = marked.includes(f.id)}
-              {@const block = blockedChoice(rules,pickedAssets,f)}
               <article class="overflow-hidden rounded-xl border border-dark/15" class:remove class:quality-card={quality}>
                 <div class="card-top flex items-center justify-between px-4">
                   <div class="flex items-center gap-2 font-medium {f.locked ? 'text-[#805900] dark:text-[#ffd054]' : ''}">
@@ -752,49 +756,12 @@
                           variant={remove ? 'outline' : 'ghost'}
                           leadingIcon={mdiTrashCanOutline}
                           aria-pressed={remove}
-                          aria-expanded={block ? explainId===f.id : undefined}
-                          onclick={() => { if(block) explainId=explainId===f.id?'':f.id; else if(!remove) choose([f]); }}
+                          onclick={() => { if (!remove) choose([f]); }}
                         >
-                          {block?'В корзину…':'В корзину'}
+                          В корзину
                         </Button>
                       </div>
-                      {#if block}
-                        <div class="mt-2 rounded-xl bg-dark/5 p-3 text-sm" role="status">
-                          {#if !block.others.length}
-                            Это последний доступный файл. Другие кадры из этого совпадения уже в корзине.
-                          {:else}
-                            {#if block.type==='series'}В серии должен остаться хотя бы один кадр.
-                            {:else if block.type==='exact'}Нужно сохранить одну точную копию.
-                            {:else}Оставьте один файл в совпадении из «Дубликатов».{/if}
-                            {#if block.others.length===1}
-                              <p class="mt-1 break-all">Уже отмечен в корзину {shotLabel(block.others[0])}.</p>
-                            {/if}
-                            {#if explainId===f.id}
-                              <p class="mt-2 text-dark/75">Чтобы отметить {shotLabel(f)}, снимите отметку с другого файла.</p>
-                              {#if block.others.length>1}
-                                <div class="flex flex-wrap gap-1 mt-1">
-                                  {#each block.others as other}
-                                    <Button size="small" variant="ghost" onclick={()=>{keep(other);explainId='';}}>Оставить {shotLabel(other)}</Button>
-                                  {/each}
-                                </div>
-                              {/if}
-                            {/if}
-                            {#if block.swap}
-                              {@const pos=current.files.findIndex(x=>assetKey(x)===assetKey(block.swap))}
-                              <div class="flex flex-wrap gap-1 mt-2">
-                                {#if quality && pos>=0}
-                                  <Button size="small" variant="ghost" leadingIcon={mdiCompare} onclick={()=>view(i,true,pos)}>Сравнить с №{pos+1}</Button>
-                                {/if}
-                                <Button size="small" variant="outline" shape="round" onclick={()=>choose([f],false,block.swap)}>
-                                  Оставить {quality && pos>=0?'№'+(pos+1):block.swap.name}, в корзину {quality?'№'+(i+1):f.name}
-                                </Button>
-                              </div>
-                            {:else if block.others.length===1}
-                              <Button size="small" variant="ghost" onclick={()=>keep(block.others[0])}>Снять отметку с {shotLabel(block.others[0])}</Button>
-                            {/if}
-                          {/if}
-                        </div>
-                      {/if}{/if}
+                      {/if}
                   </div>
                 <div class="p-4 pt-1">
                   <div class="font-medium truncate">{quality && current.quality==='series' ? '№'+(i+1)+' · ' : ''}{f.name}</div>

@@ -80,7 +80,7 @@ export function selectionRules(groups, trash, seriesReview=false) {
   return rules.sort((a,b)=>a.files.length-b.files.length);
 }
 
-export function blockedChoice(rules, picked, file) {
+export function blockedChoice(rules, picked, file, visible = null) {
   const id=assetKey(file);
   if (picked.has(id) || protectedFile(file)) return null;
   const conflicts=rules.filter(r=>r.files.some(f=>assetKey(f)===id) &&
@@ -88,6 +88,10 @@ export function blockedChoice(rules, picked, file) {
   if (!conflicts.length) return null;
   const rule=conflicts[0];
   const others=rule.files.filter(f=>assetKey(f)!==id);
-  const swap=others.length===1 && conflicts.every(r=>r.files.some(f=>assetKey(f)===assetKey(others[0]))) ? others[0] : null;
+  // Only switch an on-screen choice that resolves every overlapping constraint.
+  const candidates=others.filter(other=>
+    (!visible || visible.some(f=>assetKey(f)===assetKey(other))) &&
+    conflicts.every(r=>r.files.some(f=>assetKey(f)===assetKey(other))));
+  const swap=candidates.length===1 ? candidates[0] : null;
   return {type:rule.type,others,swap};
 }

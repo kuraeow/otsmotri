@@ -83,3 +83,16 @@ test('Next review survives rescan only when the missing shot was already trashed
  assert.deepEqual(revalidate([g],['1/b'],snapshot,new Set(['a'])),['9/b']);
  assert.throws(()=>revalidate([g],['1/b'],snapshot));
 });
+test('One click swaps a visible pair without choosing a hidden or ambiguous keeper',()=>{
+ const g={...group(1,'a','b','c'),quality:'series'};
+ const [a,b,c]=g.files;
+ const rules=selectionRules([g],new Set());
+ const picked=new Set(['a','b']);
+ assert.equal(blockedChoice(rules,picked,c,[a,c]).swap,a);
+ assert.equal(blockedChoice(rules,picked,c,[a,b,c]).swap,null);
+ const nested=selectionRules([g,{...group(2,'a','c'),exact:true}],new Set());
+ assert.equal(blockedChoice(nested,picked,c,[b,c]).swap,null);
+ assert.equal(blockedChoice(nested,picked,c,[a,c]).swap.assetId,'a');
+ const pair={...group(3,'a','b'),exact:true};
+ assert.equal(blockedChoice(selectionRules([pair],new Set()),new Set(['a']),b,[a,b]).swap.assetId,'a');
+});
